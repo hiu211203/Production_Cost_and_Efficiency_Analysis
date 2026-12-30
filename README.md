@@ -14,7 +14,7 @@ This is synthetic data from findi360 (CC BY 4.0, www.findi360.com).
 - Only 44.32% of orders were completed on time.
 
 ## Dashboard
-![Production Cost Overview](images/1.png)
-![Scrap Analysis by Shift](images/2.png)
-![Efficiency and On-Time Delivery](images/3.png)
+![Production Cost Overview](image/1.png)
+![Scrap Analysis by Shift](image/2.png)
+![Efficiency and On-Time Delivery](image/3.png)
 
